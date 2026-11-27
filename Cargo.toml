@@ -3,6 +3,7 @@ name = "slackhelper"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
+repository = "https://github.com/messer/slackhelper"
 description = "Read-only Slack fetcher that condenses recent channel activity into JSON for an LLM digest"
 
 [dependencies]
@@ -17,3 +18,8 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }
 toml = "0.8"
+
+# The profile that 'dist' will build with
+[profile.dist]
+inherits = "release"
+lto = "thin"
