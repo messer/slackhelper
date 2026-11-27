@@ -2,6 +2,7 @@
 name = "slackhelper"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Read-only Slack fetcher that condenses recent channel activity into JSON for an LLM digest"
 
 [dependencies]
